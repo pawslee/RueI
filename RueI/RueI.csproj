@@ -34,13 +34,15 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<PackageReference Include="Lib.Harmony" Version="2.2.2" />
-		<PackageReference Include="Northwood.LabAPI" Version="1.1.1" />
+		<Reference Include="LabApi"><HintPath>$(SL_REFERENCES)/LabApi.dll</HintPath></Reference>
 		<PackageReference Include="StyleCop.Analyzers.Unstable" Version="1.2.0.556">
 		  <PrivateAssets>all</PrivateAssets>
 		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
 		<Reference Include="Assembly-CSharp"><HintPath>$(SL_REFERENCES)/Assembly-CSharp.dll</HintPath></Reference>
 		<Reference Include="Assembly-CSharp-firstpass"><HintPath>$(SL_REFERENCES)/Assembly-CSharp-firstpass.dll</HintPath></Reference>
+		<Reference Include="Northwood.SCPSL"><HintPath>$(SL_REFERENCES)/Northwood.SCPSL.dll</HintPath></Reference>
+		<Reference Include="netstandard"><HintPath>$(SL_REFERENCES)/netstandard.dll</HintPath></Reference>
 		<Reference Include="Mirror"><HintPath>$(SL_REFERENCES)/Mirror.dll</HintPath></Reference>
 		<Reference Include="NorthwoodLib"><HintPath>$(SL_REFERENCES)/NorthwoodLib.dll</HintPath></Reference>
 		<Reference Include="Pooling"><HintPath>$(SL_REFERENCES)/Pooling.dll</HintPath></Reference>

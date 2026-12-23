@@ -1,6 +1,7 @@
 ﻿namespace RueI.API.Elements.Parameters;
 
 using global::Utils.Networking;
+using InventorySystem.Items;
 using Mirror;
 
 /// <summary>
